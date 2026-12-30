@@ -1,15 +1,15 @@
-﻿# Transport AQA вЂ” Page Object Model
+﻿# Transport AQA — Page Object Model
 
 Java 11 + Selenium 4 + TestNG + WebDriverManager + AssertJ + Logback.
 
-## Р—Р°РїСѓСЃРє
+## Запуск
 
     mvn clean test
 
 ## Headless
 
-РџРѕРјРµРЅСЏР№С‚Рµ `headless=false` в†’ `headless=true` РІ `src/test/resources/config.properties`.
+Поменяйте `headless=false` → `headless=true` в `src/test/resources/config.properties`.
 
-## РЎС‚СЂСѓРєС‚СѓСЂР°
+## Структура
 
-    tests в†’ pages в†’ components в†’ core
+    tests → pages → components → core
