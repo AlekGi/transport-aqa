@@ -1,0 +1,10 @@
+﻿<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Transport AQA Suite">
+    <test name="All tests">
+        <classes>
+            <class name="com.transport.aqa.tests.LoginTest"/>
+            <class name="com.transport.aqa.tests.RouteSearchTest"/>
+            <class name="com.transport.aqa.tests.CheckoutTest"/>
+        </classes>
+    </test>
+</suite>
